@@ -2,10 +2,9 @@
 The information on this page has been designed to get the **ewsdocker/debian-netsurf** container built as quickly as possible.  
 
 ____  
-
 #### Installing ewsdocker/debian-netsurf  
 
-The following scripts will download the selected **ewsdocker/debian-netsurf** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
+The following scripts will download the selected **ewsdocker/debian-netsurf** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s). The makes it possible to run **ewsdocker/debian-netsurf** from a menu icon in the **Internet** category.  
 
 The _default_ values will install all directories and contents in the **docker host** user's home directory. Refer to [Mapping docker host resources to the docker container](https://github.com/ewsdocker/debian-netsurf/wiki/QuickStart#mapping), below.  
 
@@ -127,7 +126,6 @@ _____
 
 ____  
 #### <a name="mapping"></a>Mapping docker host resources to the docker container  
-
 
 The following is a list of exposed volumes and the intended use.  
 
