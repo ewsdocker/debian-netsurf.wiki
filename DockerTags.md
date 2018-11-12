@@ -15,7 +15,7 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=4><br>Newest Version</th></tr>
+    <tr><th colspan=4><br>Newest Version<br><br></th></tr>
     <tr>
       <th><b>latest</b></th>
       <th>9.5.6</th>
@@ -28,14 +28,14 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
       <th>3.8</th>
       <th>9.5.4-gtk2</th>
     </tr>
-    <tr><th colspan=5><br>Edge Development</th></tr>
+    <tr><th colspan=5><br>Edge Development<br><br></th></tr>
     <tr>
       <th><b>edge</b></th>
       <th>9.5.7</th>
       <th>3.8</th>
       <th>9.5.4-gtk2</th>
     </tr>
-    <tr><th colspan=5><br>History</th></tr>
+    <tr><th colspan=5><br>History<br><br></th></tr>
     <tr>
       <th><b>9.5.6</b></th>
       <th>9.5.6</th>

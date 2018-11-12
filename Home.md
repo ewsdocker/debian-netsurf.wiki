@@ -2,6 +2,10 @@
 **The NetSurf Internet Browser in a Docker image.**  
 
 ____  
+"[NetSurf](http://www.netsurf-browser.org/) is a free, open source web browser. It is written in C and released under the GNU Public Licence version 2. [NetSurf](http://www.netsurf-browser.org/) has its own layout and rendering engine entirely written from scratch. It is small and capable of handling many of the web standards in use today." - [NetSurf.org](http://www.netsurf-browser.org/) web page.
+
+**ewsdocker/debian-netsurf** is a _Docker container_ wrapper around the [NetSurf](http://www.netsurf-browser.org/) browser.
+____  
 
 <br>  
 <table border=1>
@@ -16,6 +20,9 @@ ____
     </td>
   </tr>
 </table>  
+<br>  
+
+____  
 
 **Continue to [Quick Start](https://github.com/ewsdocker/debian-netsurf/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-netsurf** !  
 
@@ -27,7 +34,7 @@ ____
     <tr>
       <th>&nbsp;Docker Tag&nbsp;</th>
       <th>&nbsp;Git Version&nbsp;</th>
-      <th>&nbsp;NetSurf Version&nbsp;</th>
+      <th>&nbsp;<a style="text-decoration:none;" href="http://www.netsurf-browser.org/">NetSurf</a>&nbsp;</th>
       <th>&nbsp;debian-kaptain&nbsp;</th>
     </tr>
   </thead>
