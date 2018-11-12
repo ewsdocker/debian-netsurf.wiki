@@ -76,13 +76,13 @@ The following table shows the setting of container value(s):
  </thead>
  <tbody>
   <tr>
-   <td>&nbsp;LMS_BASE&nbsp;</td>
-   <td>&nbsp;set to same value as /usrlocal&nbsp;<br>
-       &nbsp;(used only for <b>lms-setup</b>)&nbsp</td>
+   <td valign="top">&nbsp;<b>LMS_BASE</b>&nbsp;</td>
+   <td>&nbsp;set to same value as /usrlocal<br>
+       &nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
   </tr>
   <tr>
-   <td>&nbsp;LMSBUILD_VERSION&nbsp;</td>
-   <td>&nbsp;(<b>OPTIONAL</b>)&nbsp;&nbsp;<br>
+   <td valign="top">&nbsp;<b>LMSBUILD_VERSION</b>&nbsp;</td>
+   <td>&nbsp;(<b>OPTIONAL</b>)<br>
        &nbsp;&nbsp;set to same value as /usrlocal<br>
        &nbsp;&nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
   </tr>
