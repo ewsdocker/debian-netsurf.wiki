@@ -76,8 +76,15 @@ The following table shows the setting of container value(s):
  </thead>
  <tbody>
   <tr>
-   <td>LMS_BASE</td>
-   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+   <td>&nbsp;LMS_BASE&nbsp;</td>
+   <td>&nbsp;set to same value as /usrlocal&nbsp;<br>
+       &nbsp;(used only for <b>lms-setup</b>)&nbsp</td>
+  </tr>
+  <tr>
+   <td>&nbsp;LMSBUILD_VERSION&nbsp;</td>
+   <td>&nbsp;(<b>OPTIONAL</b>)&nbsp;&nbsp;<br>
+       &nbsp;&nbsp;set to same value as /usrlocal<br>
+       &nbsp;&nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
   </tr>
  </tbody>
 </table>
