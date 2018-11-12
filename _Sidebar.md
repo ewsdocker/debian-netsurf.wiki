@@ -6,15 +6,11 @@ ____
 
 [License](https://github.com/ewsdocker/debian-netsurf/wiki/License)  
 ____  
-
 [NetSurf](http://www.netsurf-browser.org/)
 ____  
-
 [GitHub Source](https://github.com/ewsdocker/debian-netsurf)  
 [Docker Image](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
-
 ____  
-
 [debian-kaptain](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
 [debian-base-gui](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
 [debian-base](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
