@@ -1,15 +1,15 @@
 [Home](https://github.com/ewsdocker/debian-netsurf/wiki)  
 ____  
 [NetSurf](http://www.netsurf-browser.org/)
+
+[GitHub Source](https://github.com/ewsdocker/debian-netsurf)  
+[Docker Image](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
 ____  
 [Quick Start](https://github.com/ewsdocker/debian-netsurf/wiki/QuickStart)  
 [Command-line Interface](https://github.com/ewsdocker/debian-netsurf/wiki/CommandLineInterface)  
 [Docker Tags](https://github.com/ewsdocker/debian-netsurf/wiki/DockerTags)  
 
 [License](https://github.com/ewsdocker/debian-netsurf/wiki/License)  
-____  
-[GitHub Source](https://github.com/ewsdocker/debian-netsurf)  
-[Docker Image](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
 ____  
 [debian-kaptain](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
 [debian-base-gui](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
