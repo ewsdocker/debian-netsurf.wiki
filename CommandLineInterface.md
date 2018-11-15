@@ -15,7 +15,7 @@ If a need arises for a command-line interface, the following steps should work:
 
 ____  
 
-**Persisting Container Modifications**  
+#### <a name="persisting"></a>Persisting Container Modifications  
 
 The changes made to a running container are volatile, to say the least.  They will disappear the next time a **docker rm** is performed on the container, or if the container was created (_docker run_) with the **--rm** option, and it is exited.  
 
