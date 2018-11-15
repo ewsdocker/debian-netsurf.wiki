@@ -22,16 +22,16 @@ ____
        ewsdocker/debian-netsurf lms-setup  
 
 ____  
-**ewsdocker/debian-netsurf:9.5.6**
+**ewsdocker/debian-netsurf:9.5.7**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-netsurf-9.5.6:/root \
-               --name=debian-netsurf-9.5.6 \
-           ewsdocker/debian-netsurf:9.5.6 lms-setup  
+               -v ${HOME}/.config/docker/debian-netsurf-9.5.7:/root \
+               --name=debian-netsurf-9.5.7 \
+           ewsdocker/debian-netsurf:9.5.7 lms-setup  
 
 ____  
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
@@ -59,7 +59,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-netsurf-9.5.6
+   <td>~/.config/docker/debian-netsurf-9.5.7
   </tr>
  </tbody>
 </table>
@@ -112,17 +112,17 @@ ____
        ewsdocker/debian-netsurf
 
 _____  
-**ewsdocker/debian-netsurf:9.5.6**
+**ewsdocker/debian-netsurf:9.5.7**
   
     docker run -v /etc/localtime:/etc/localtime:ro \
            -e DISPLAY=unix${DISPLAY} \
            -v /tmp/.X11-unix:/tmp/.X11-unix \
            -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
            -v ${HOME}/source:/source \
-           -v ${HOME}/.config/docker/debian-netsurf-9.5.6/workspace:/workspace \
-           -v ${HOME}/.config/docker/debian-netsurf-9.5.6:/root \
-           --name=debian-netsurf-9.5.6 \
-       ewsdocker/debian-netsurf:9.5.6  
+           -v ${HOME}/.config/docker/debian-netsurf-9.5.7/workspace:/workspace \
+           -v ${HOME}/.config/docker/debian-netsurf-9.5.7:/root \
+           --name=debian-netsurf-9.5.7 \
+       ewsdocker/debian-netsurf:9.5.7  
 
 ____  
 #### <a name="mapping"></a>Mapping docker host resources to the docker container  
