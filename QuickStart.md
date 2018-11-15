@@ -2,7 +2,7 @@
 The information on this page has been designed to get the **ewsdocker/debian-netsurf** container built as quickly as possible.  
 
 ____  
-#### Installing ewsdocker/debian-netsurf  
+#### <a name="installing"></a>Installing ewsdocker/debian-netsurf  
 
 The following scripts will download the selected **ewsdocker/debian-netsurf** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s). The makes it possible to run **ewsdocker/debian-netsurf** from a menu icon in the **Internet** category.  
 
@@ -90,7 +90,7 @@ The following table shows the setting of container value(s):
 </ul>  
 
 ____  
-#### Running the installed scripts  
+#### <a name="running"></a>Running the installed scripts  
 
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:  
 
@@ -172,7 +172,7 @@ If a listed **Docker container** volume is not provided, it will default to an i
 </ul>  
 
 ____  
-#### Persistence  
+#### <a name="persistence"></a>Persistence  
 
 In order to persist the [NetSurf](http://www.netsurf-browser.org/) application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
