@@ -1,4 +1,4 @@
-### ewsdocker/debian-netsurf:9.5.7  
+### ewsdocker/debian-netsurf:9.5.8  
 **The NetSurf Internet Browser in a Docker image.**  
 
 ____  
@@ -44,13 +44,13 @@ ____
     </tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.7</th>
+      <th>9.5.8</th>
       <th>3.8</th>
       <th>9.5.4-gtk2</th>
     </tr>
     <tr>
-      <th><b>9.5.7</b></th>
-      <th>9.5.7</th>
+      <th><b>9.5.8</b></th>
+      <th>9.5.8</th>
       <th>3.8</th>
       <th>9.5.4-gtk2</th>
     </tr>
@@ -59,7 +59,7 @@ ____
     </tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.8</th>
+      <th>9.5.9</th>
       <th>3.8</th>
       <th>9.5.4-gtk2</th>
     </tr>
