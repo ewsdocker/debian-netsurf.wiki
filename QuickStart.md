@@ -1,15 +1,16 @@
-### Quick Start
-The information on this page has been designed to get the **ewsdocker/debian-netsurf** container built as quickly as possible.  
+### Quick Start  
+
+The information on this page has been designed to get the **ewsdocker/debian-netsurf-packager** container built as quickly as possible.  
 
 ____  
-#### <a name="installing"></a>Installing ewsdocker/debian-netsurf  
+#### <a name="installing"></a>Installing ewsdocker/debian-netsurf-packager  
 
-The following scripts will download the selected **ewsdocker/debian-netsurf** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s). This makes it possible to run **ewsdocker/debian-netsurf** from a menu icon in the **Internet** category.  
+The following scripts will download the selected **ewsdocker/debian-netsurf-packager** image, create a container, setup and populate the directory structures, and create the run-time scripts. This makes it possible to run **ewsdocker/debian-netsurf-packager** from a menu icon in the **Internet** category.  
 
-The _default_ values will install all directories and contents in the **docker host** user's home directory. Refer to [Mapping docker host resources to the docker container](https://github.com/ewsdocker/debian-netsurf/wiki/QuickStart#mapping), below.  
+The _default_ values will install all directories and contents in the **docker host** user's home directory. Refer to [Mapping docker host resources to the docker container](https://github.com/ewsdocker/debian-netsurf-packager/wiki/QuickStart#mapping), below.  
 
 ____  
-**ewsdocker/debian-netsurf:latest**  
+**ewsdocker/debian-netsurf-packager:latest**  
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
@@ -17,21 +18,21 @@ ____
                -e LMS_BASE="${HOME}/.local" \
                -e LMSBUILD_VERSION="latest"\
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-netsurf-latest:/root \
-               --name=debian-netsurf-latest \
-       ewsdocker/debian-netsurf lms-setup  
+               -v ${HOME}/.config/docker/debian-netsurf-packager-latest:/root \
+               --name=debian-netsurf-packager-latest \
+       ewsdocker/debian-netsurf-packager lms-setup  
 
 ____  
-**ewsdocker/debian-netsurf:9.5.10**
+**ewsdocker/debian-netsurf-packager:9.5.4**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-netsurf-9.5.10:/root \
-               --name=debian-netsurf-9.5.10 \
-           ewsdocker/debian-netsurf:9.5.10 lms-setup  
+               -v ${HOME}/.config/docker/debian-netsurf-packager-9.5.4:/root \
+               --name=debian-netsurf-packager-9.5.4 \
+           ewsdocker/debian-netsurf-packager:9.5.4 lms-setup  
 
 ____  
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
@@ -59,7 +60,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-netsurf-9.5.10
+   <td>~/.config/docker/debian-netsurf-packager-9.5.4
   </tr>
  </tbody>
 </table>
@@ -95,34 +96,27 @@ ____
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:  
 
  - the executable scripts have been copied to **~/bin**;  
- - the application desktop file(s) have been copied to **~/.local/share/applications**, and are availablie in any _task bar_ menu;  
- - the associated **debian-netsurf-"version"** executable script (shown below) will be found in **~/.local/bin**, and _should_ be customized with proper local volume names;   
+ - the associated **debian-netsurf-packager-"version"** executable script (shown below) will be found in **~/.local/bin**, and _should_ be customized with proper local volume names;   
 
 ____  
-**ewsdocker/debian-netsurf**  
+**ewsdocker/debian-netsurf-packager**  
 
     docker run -v /etc/localtime:/etc/localtime:ro \
-           -e DISPLAY=unix${DISPLAY} \
-           -v /tmp/.X11-unix:/tmp/.X11-unix \
-           -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
            -v ${HOME}/source:/source \
-           -v ${HOME}/.config/docker/debian-netsurf-latest/workspace:/workspace \
-           -v ${HOME}/.config/docker/debian-netsurf-latest:/root \
-           --name=debian-netsurf-latest \
-       ewsdocker/debian-netsurf
+           -v ${HOME}/.config/docker/debian-netsurf-packager-latest/workspace:/workspace \
+           -v ${HOME}/.config/docker/debian-netsurf-packager-latest:/root \
+           --name=debian-netsurf-packager-latest \
+       ewsdocker/debian-netsurf-packager
 
 _____  
-**ewsdocker/debian-netsurf:9.5.10**
+**ewsdocker/debian-netsurf-packager:9.5.4**
   
     docker run -v /etc/localtime:/etc/localtime:ro \
-           -e DISPLAY=unix${DISPLAY} \
-           -v /tmp/.X11-unix:/tmp/.X11-unix \
-           -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
            -v ${HOME}/source:/source \
-           -v ${HOME}/.config/docker/debian-netsurf-9.5.10/workspace:/workspace \
-           -v ${HOME}/.config/docker/debian-netsurf-9.5.10:/root \
-           --name=debian-netsurf-9.5.10 \
-       ewsdocker/debian-netsurf:9.5.10  
+           -v ${HOME}/.config/docker/debian-netsurf-packager-9.5.4/workspace:/workspace \
+           -v ${HOME}/.config/docker/debian-netsurf-packager-9.5.4:/root \
+           --name=debian-netsurf-packager-9.5.4 \
+       ewsdocker/debian-netsurf-packager:9.5.4  
 
 ____  
 #### <a name="mapping"></a>Mapping docker host resources to the docker container  
@@ -176,9 +170,9 @@ ____
 
 In order to persist the [NetSurf](http://www.netsurf-browser.org/) application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
-    -v ${HOME}/.config/docker/debian-netsurf-"version":/root  
+    -v ${HOME}/.config/docker/debian-netsurf-packager-"version":/root  
 
-Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/docker/debian-netsurf-"version"** docker _host_ directory to the **/root** directory in the docker _container_.  
+Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/docker/debian-netsurf-packager-"version"** docker _host_ directory to the **/root** directory in the docker _container_.  
 ____  
 #### <a name="timestamps"></a>Timestamps  
 
@@ -187,14 +181,4 @@ It is important to keep the time and date on docker _host_ files that have been 
     -v /etc/localtime:/etc/localtime:ro  
 
 ____  
-#### <a name="about"></a>About the X11 Server / GUI Stack  
-
-The **ewsdocker/debian-netsurf** image is built on the [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) docker image. This docker images provide the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
-
-    docker run -e DISPLAY=unix${DISPLAY} \
-               -v /tmp/.X11-unix:/tmp/.X11-unix \
-               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-
-Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
-____  
-[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-netsurf/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Command-line Interface](https://github.com/ewsdocker/debian-netsurf/wiki/CommandLineInterface)  
+[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-netsurf-packager/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/debian-netsurf-packager/wiki/DockerTags)  
