@@ -20,24 +20,31 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
     <tr><th colspan=4><br>Newest Version<br><br></th></tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.10</th>
+      <th>9.6.0</th>
       <th>3.8</th>
-      <th>9.5.4-gtk2</th>
+      <th>9.6.0-gtk2</th>
     </tr>
     <tr>
-      <th><b>9.5.10</b></th>
-      <th>9.5.10</th>
+      <th><b>9.6.0</b></th>
+      <th>9.6.0</th>
       <th>3.8</th>
-      <th>9.5.4-gtk2</th>
+      <th>9.6.0-gtk2</th>
     </tr>
-    <tr><th colspan=5><br>Edge Development<br><br></th></tr>
+    <tr><th colspan=4><br>Edge Development<br><br></th></tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.11</th>
+      <th>9.6.1</th>
       <th>3.8</th>
-      <th>9.5.4-gtk2</th>
+      <th>9.6.0-gtk2</th>
     </tr>
-    <tr><th colspan=5><br>History<br><br></th></tr>
+    <tr><th colspan=4><br>History<br><br></th></tr>
+    <tr>
+      <th><b>9.6.0</b></th>
+      <th>9.6.0</th>
+      <th>3.8</th>
+      <th>9.6.0-gtk2</th>
+    </tr>
+    <tr><th colspan=4>&nbsp;</th></tr>
     <tr>
       <th><b>9.5.10</b></th>
       <th>9.5.10</th>
@@ -76,6 +83,7 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
     </tr>
   </tbody>
 </table>  
+<br />
 
 ____  
 [Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-netsurf/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-netsurf/wiki)  

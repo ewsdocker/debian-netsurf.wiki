@@ -6,7 +6,11 @@ If a need arises for a command-line interface, the following steps should work:
   - After the GUI interface is presented, return to the docker _host_ console (where the container was started) and enter the following docker _exec_ command (substitute the name assigned to the container in the **docker run** command for [NetSurf](http://www.netsurf-browser.org/) below:  
 
 
-    docker exec -it debian-netsurf-9.5.10 /bin/bash  
+    docker exec -it debian-netsurf-9.6.0 /bin/bash  
+
+or  
+
+    docker exec -it debian-netsurf-latest /bin/bash  
 
 
   - When the startup has completed, a command prompt (**#**) will be presented.  
